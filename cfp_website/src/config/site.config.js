@@ -158,9 +158,9 @@ export const FRIDGE_LOCATIONS = [
     id: 7,
     name: 'Oak Park Art League',
     neighborhood: 'Oak Park, IL',
-    address: '',
+    address: '720 Chicago Ave, Oak Park, IL 60302',
     amenities: 'Coming Soon',
-    mapsUrl: '',
+    mapsUrl: 'https://maps.app.goo.gl/zePaV4WF14fWfrHCA',
   },
 ]
 
