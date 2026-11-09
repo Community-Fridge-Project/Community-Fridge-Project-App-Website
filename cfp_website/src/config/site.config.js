@@ -154,6 +154,14 @@ export const FRIDGE_LOCATIONS = [
     amenities: 'Fridge/freezer/pantry',
     mapsUrl: 'https://maps.app.goo.gl/eP159LXPxQyMnKJW6',
   },
+  {
+    id: 7,
+    name: 'Oak Park Art League',
+    neighborhood: 'Oak Park, IL',
+    address: '',
+    amenities: 'Coming Soon',
+    mapsUrl: '',
+  },
 ]
 
 // ─── COMMUNITY PARTNERS ──────────────────────────────────────────────────────
