@@ -146,6 +146,14 @@ export const FRIDGE_LOCATIONS = [
     amenities: 'Fridge/freezer/pantry',
     mapsUrl: 'https://maps.google.com/?q=1101+S+Austin+Blvd,+Chicago,+IL+60644',
   },
+  {
+    id: 6,
+    name: 'Grace Episcopal Church',
+    neighborhood: 'Oak Park, IL',
+    address: '924 Lake St, Oak Park, IL 60301',
+    amenities: 'Fridge/freezer/pantry',
+    mapsUrl: 'https://maps.app.goo.gl/eP159LXPxQyMnKJW6',
+  },
 ]
 
 // ─── COMMUNITY PARTNERS ──────────────────────────────────────────────────────
