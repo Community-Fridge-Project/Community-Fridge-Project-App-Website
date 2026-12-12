@@ -95,7 +95,7 @@ export default function Footer() {
               Our Fridges
             </h3>
             <ul className="space-y-2">
-              {fridges.slice(0, 6).map((loc) => (
+              {fridges.slice(0, 7).map((loc) => (
                 <li key={loc.id} className="text-gray-400 text-sm">
                   📍 {loc.name}
                 </li>
