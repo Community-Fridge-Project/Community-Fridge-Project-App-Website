@@ -159,7 +159,7 @@ export const FRIDGE_LOCATIONS = [
     name: 'Oak Park Art League',
     neighborhood: 'Oak Park, IL',
     address: '720 Chicago Ave, Oak Park, IL 60302',
-    amenities: 'Coming Soon',
+    amenities: 'Fridge/pantry',
     mapsUrl: 'https://maps.app.goo.gl/zePaV4WF14fWfrHCA',
   },
 ]
