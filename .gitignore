@@ -15,6 +15,8 @@ env/
 ENV/
 .env
 .env.local
+.env.*
+!.env.example
 *.env
 
 # ─── Node / React Website ──────────────────────────────────────────
@@ -25,7 +27,8 @@ cfp_website/.vite/
 *.pem
 *.key
 secrets.json
-.streamlit/secrets.toml
+# Match secrets.toml in any folder (cfp_app/.streamlit/ included)
+**/.streamlit/secrets.toml
 
 # ─── OS / Editor ───────────────────────────────────────────────────
 .DS_Store
@@ -41,3 +44,8 @@ Thumbs.db
 # ─── Temp files ────────────────────────────────────────────────────
 ~$*
 *.tmp
+
+# ─── Notes and vaults (never in this public repo) ────────────────
+.obsidian/
+Vaults/
+.context-capture/
